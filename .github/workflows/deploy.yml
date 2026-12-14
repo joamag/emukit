@@ -17,9 +17,7 @@ jobs:
       - name: Print Node.js information
         run: node --version
       - name: Install package
-        run: npm install
-      - name: Install package (development)
-        run: npm install --only=dev
+        run: npm ci
       - name: Verify Javascript code linting
         run: npm run lint
       - name: Run unit tests
