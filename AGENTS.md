@@ -5,14 +5,14 @@
 Always format the code before commiting using, making sure that the TypeScript code is properly formatted using:
 
 ```bash
-yarn install
-yarn run pretty
+npm install
+npm run pretty
 ```
 
 Then verify that the linting rules are respected using:
 
 ```bash
-yarn run lint
+npm run lint
 ```
 
 ## Testing
@@ -23,8 +23,8 @@ and run the appropriate test suite (last command).
 Try to run the unit tests whenever making changes to the codebase, before commiting new code.
 
 ```bash
-yarn install
-yarn test
+npm install
+npm test
 ```
 
 ## Style Guide
@@ -89,9 +89,9 @@ version: 0.10.23
 
 Before committing, ensure that the following operations items check:
 
-- [ ] Code is formatted with `yarn run pretty`
-- [ ] Linting passes: `yarn run lint`
-- [ ] Tests pass: `yarn test`
+- [ ] Code is formatted with `npm run pretty`
+- [ ] Linting passes: `npm run lint`
+- [ ] Tests pass: `npm test`
 - [ ] CHANGELOG.md is updated in [Unreleased] section
 - [ ] No debugging print statements or commented-out code
 - [ ] CRLF line endings are preserved
